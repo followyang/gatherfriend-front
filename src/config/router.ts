@@ -22,25 +22,23 @@ import CarMatch from '../pages/CarMatch.vue';
 
 
 const routes = [
-    { path: '/', component: Index },
-    { path: '/team', component: TeamPage },
-    { path: '/team/add', component: TeamAdd },
-    { path: '/user', component: User },
-    { path: '/search', component: Search },
-    { path: '/user/edit', component: UserEdit },
-    { path: '/user/list', component: UserResult },
-    { path: '/user/login', component: UserLogin },
-    { path: '/user/register', component: UserRegister },
-    { path: '/community', component: Community },
-    { path: '/findPassword', component: FindPasswordPage },
-    { path: '/team/result', component: TeamResult },
-    { path: '/user/result', component: UserResult },
-    { path: '/user/chat/:userId', component: UserChat },
-    { path: '/team/update/:teamId', component: TeamUpdate },
-    { path: '/team/chat/:teamId', component: TeamChat },
-    { path: '/car/match' , component : CarMatch}
-
-]
+    { path: '/', component: Index, meta: { title: '聚友' } }, // 主页标题
+    { path: '/team', component: TeamPage, meta: { title: '队伍' } }, // 队伍页面标题
+    { path: '/team/add', component: TeamAdd, meta: { title: '创建队伍' } },
+    { path: '/user', component: User, meta: { title: '我的' } },
+    { path: '/search', component: Search, meta: { title: '搜索' } },
+    { path: '/user/edit', component: UserEdit, meta: { title: '编辑资料' } },
+    { path: '/user/list', component: UserResult, meta: { title: '用户列表' } },
+    { path: '/user/login', component: UserLogin, meta: { title: '登录' } },
+    { path: '/user/register', component: UserRegister, meta: { title: '注册' } },
+    { path: '/community', component: Community, meta: { title: '社区' } },
+    { path: '/findPassword', component: FindPasswordPage, meta: { title: '找回密码' } },
+    { path: '/team/result', component: TeamResult, meta: { title: '队伍搜索结果' } },
+    { path: '/user/chat/:userId', component: UserChat, meta: { title: '聊天' } },
+    { path: '/team/update/:teamId', component: TeamUpdate, meta: { title: '编辑队伍' } },
+    { path: '/team/chat/:teamId', component: TeamChat, meta: { title: '队伍聊天' } },
+    { path: '/car/match', component: CarMatch, meta: { title: '拼车匹配' } } // 拼车页面标题
+];
 
 // 创建路由实例
 const router = createRouter({

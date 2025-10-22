@@ -3,7 +3,7 @@ import router from './config/router.ts'
 import { createPinia } from 'pinia'
 
 import App from './App.vue'
-import { Button, NavBar, Tabbar, Icon ,DatePicker, Toast} from 'vant'
+import { Button, NavBar, Tabbar, Icon ,DatePicker, Toast, TimePicker} from 'vant'
 
 const pinia = createPinia()
 const app = createApp(App)
@@ -15,4 +15,6 @@ app.use(router)
 app.use(pinia)
 app.use(DatePicker)
 app.use(Toast)
+app.use(TimePicker)
+
 app.mount('#app')
